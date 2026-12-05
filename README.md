@@ -1,4 +1,4 @@
-# AstraPM 2.0 — Autonomous Portfolio Management System
+# AstraPM  — Autonomous Portfolio Management System
 **Yubi Engineering Campus Challenge · Problem Statement 5**
 
 AstraPM is an auditable multi-agent portfolio-management simulation for 50 client mandates over 24 monthly periods. It combines constrained mean-variance portfolio construction, risk and suitability controls, a fail-closed compliance gateway, idempotent order execution, stress testing, and an interactive institutional-style dashboard.
