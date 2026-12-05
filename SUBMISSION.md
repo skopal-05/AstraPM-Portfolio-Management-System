@@ -1,9 +1,9 @@
 # Problem 5 — Autonomous Portfolio Management System
 
-**Candidate Name:** [Enter full name]  
-**Institution & Roll Identifier:** VIT Vellore | [Enter roll number]  
-**GitHub Repository Link:** [Enter repository URL]  
-**Target Commit Hash:** [Enter final commit SHA]
+**Candidate Name:** Kopal Sachan
+**Institution & Roll Identifier:** VIT Vellore | 23BCE0238 
+**GitHub Repository Link:** https://github.com/skopal-05/AstraPM-Portfolio-Management-System  
+**Target Commit Hash:** 893f36ffe5e61154ba2b18c89e3ca85f2a8e2b0a
 
 ## 1. Problem Definition
 AstraPM manages 50 distinct client mandates over a simulated 24-month horizon. Each mandate has a risk tier, investment horizon, liquidity reserve, and restricted assets. The engineering objective is to coordinate autonomous portfolio decisions while preventing unsuitable or prohibited trades from reaching execution.
