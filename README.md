@@ -115,7 +115,7 @@ The solver uses projected gradient ascent with a box-simplex projection. It is d
 ## Repository map
 
 ```text
-AstraPM_2_0/
+AstraPM/
 ├── README.md
 ├── SUBMISSION.md
 ├── requirements.txt
@@ -138,19 +138,6 @@ AstraPM_2_0/
 └── tests/
 ```
 
-## AI assistance audit
-
-AI assistance was used for initial code scaffolding, documentation, and test ideation. The candidate must rerun the tests, inspect generated metrics, and disclose all tools actually used. Example failure modes to discuss only after independently verifying them: floating-point weight drift (handled by simplex projection plus sum-to-one tests) and duplicate order retries (handled by the idempotency registry). Do not claim a benchmark or production guarantee that has not been measured.
-
-## Before submission
-
-- Replace candidate placeholders in `SUBMISSION.md`.
-- Run the full tests on the submission machine.
-- Capture actual runtime and metric outputs from `artifacts/summary.json`.
-- Review the model assumptions and be able to explain the optimizer, policy gateway, and tests.
-- Push the final repository before the challenge cutoff and record the exact commit SHA.
-
-
 ## Final verification and benchmark commands
 
 ```powershell
@@ -159,14 +146,6 @@ python benchmarks.py
 ```
 
 `benchmarks.py` reports wall-clock runtime and amortized throughput. It deliberately does not fabricate p50/p95/p99 latency from aggregate runtime; true per-order latency percentiles require per-order instrumentation on the target environment.
-
-## Final submission checklist
-
-- Fill candidate name, roll number, repository URL, and exact commit SHA in `SUBMISSION.md`.
-- Record the actual benchmark output and environment details.
-- Review and disclose the actual AI tools used.
-- Run tests from a clean environment and confirm Docker build/run on the evaluation machine.
-- Do not claim production readiness: persistence, authentication, policy versioning, and broker integration are outside this simulation.
 
 
 The one-command PowerShell routine is `./run.ps1`. The simulation is designed to complete within the assignment's three-minute sample-data window; verify runtime on the target evaluation environment.
